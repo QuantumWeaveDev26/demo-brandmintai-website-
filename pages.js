@@ -78,7 +78,7 @@ const workbenches = {
   ]
 }
 
-export const localRoutePaths = [...Object.keys(localPages), 'contact']
+export const localRoutePaths = [...Object.keys(localPages), 'contact', 'refer-a-friend']
 
 function mountWorkbench(target, gsap) {
   const steps = workbenches[target.id]
